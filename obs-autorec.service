@@ -1,0 +1,10 @@
+[Unit]
+Description=Grava jogos da Steam automaticamente no OBS
+
+[Service]
+ExecStart=%h/bin/obs-autorec.sh
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

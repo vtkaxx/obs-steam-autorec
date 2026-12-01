@@ -1,0 +1,7 @@
+BS_URL="obsws://127.0.0.1:4455/SUA_SENHA"
+
+# AppIds dos jogos da Steam que devem gravar, separados por |
+# Exemplo: DRAGON QUEST XI S = 1295510
+APPIDS="1295510|OUTRO_ID"
+
+# INTERVAL=5
