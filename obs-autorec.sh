@@ -1,3 +1,4 @@
+#!/bin/bash$
 CONFIG="${OBS_AUTOREC_CONFIG:-${XDG_CONFIG_HOME:-$HOME/.config}/obs-autorec/config}"
 
 if [ ! -r "$CONFIG" ]; then
